@@ -1,5 +1,5 @@
 //=============================================================================
-// main.js v1.4.4
+// main.js v1.8.0
 //=============================================================================
 
 const scriptUrls = [
@@ -47,7 +47,6 @@ class Main {
             document.body.removeChild(loadingSpinner);
         }
     }
-    
 
     testXhr() {
         const xhr = new XMLHttpRequest();
